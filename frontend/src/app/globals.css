@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  scroll-behavior: smooth;
+  background-color: #ffffff;
+  color: #111114;
+  font-family: var(--font-sans);
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+}
+
+/* Full-width luminous aurora header fading smoothly into pure white */
+.aurora-hero {
+  background-color: #ffffff;
+  background-image:
+    radial-gradient(ellipse 58% 72% at 12% 14%, rgba(247, 84, 96, 0.56), transparent 64%),
+    radial-gradient(ellipse 46% 62% at 48% 6%, rgba(212, 194, 148, 0.52), transparent 64%),
+    radial-gradient(ellipse 62% 76% at 88% 20%, rgba(154, 134, 246, 0.52), transparent 66%),
+    radial-gradient(ellipse 85% 58% at 50% 48%, rgba(192, 178, 252, 0.36), transparent 72%),
+    linear-gradient(180deg, rgba(252, 236, 240, 0.45) 0%, rgba(255, 255, 255, 0.85) 72%, #ffffff 100%);
+}
+
+/* Subtle rounded-tile frosted glass grid behind the hero studio card */
+.frosted-tiles {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='68' height='68' viewBox='0 0 68 68'%3E%3Crect x='5' y='5' width='58' height='58' rx='14' fill='rgba(255,255,255,0.24)' stroke='rgba(255,255,255,0.32)' stroke-width='1'/%3E%3C/svg%3E");
+  background-size: 68px 68px;
+  mask-image: radial-gradient(ellipse 72% 78% at 50% 45%, #000 30%, transparent 78%);
+  -webkit-mask-image: radial-gradient(ellipse 72% 78% at 50% 45%, #000 30%, transparent 78%);
+}
